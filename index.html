@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main>
+
+    <h1>Meu Perfil</h1>
+
+    <div id="perfil">
+      <div id="foto"></div>
+
+      <h2 id="nome">Felipe Rangel da Silva dos Santos</h2>
+
+      <p id="descricao">
+        Estudante de Ciência da Computação, 17 anos. Grande interesse em tecnologia, com disciplina e evolução contínua.</p>
+
+      <button onclick="toggleMenu()">Editar</button>
+
+      <div id="menu" style="display: none;">
+        <input type="text" id="inputNome" placeholder="Novo nome">
+        <button onclick="mudarNome()">Mudar nome</button>
+
+        <input type="color" id="inputCor">
+        <button onclick="mudarCor()">Mudar cor</button>
+
+        <input type="text" id="inputDescricao" placeholder="Nova descrição">
+        <button onclick="mudarDescricao()">Mudar descrição</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      © 2026 —
+      <a href="https://github.com/felrang" target="_blank">
+        @felrang
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
